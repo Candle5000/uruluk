@@ -165,7 +165,7 @@ $(function () {
           const itemSkill = item.skill ? item.skill : item[skillCharacterClass];
           const skillTag = $("<li />");
           skillTag.addClass("item-passive-skill");
-          const skillText = (item.skill ? item.skill.description : item[skillCharacterClass].description);
+          const skillText = item.skill ? item.skill.description : item[skillCharacterClass].description;
           if (itemSkill.trigger_charge > 0) {
             skillTag.addClass("form-check charge-type-skill");
             const skillCheckbox = $("<input />").attr("type", "checkbox").attr("id", "item-skill-" + index).addClass("form-check-input item-skill-check").data("slot-index", index);
