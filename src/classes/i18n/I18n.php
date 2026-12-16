@@ -25,7 +25,7 @@ class I18n
             $message = str_replace('{' . $argKey . '}', $arg, $message);
         }
 
-        return htmlspecialchars($message);
+        return $message;
     }
 
     public function getLangCode()

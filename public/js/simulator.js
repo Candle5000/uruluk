@@ -165,7 +165,7 @@ $(function () {
           const itemSkill = item.skill ? item.skill : item[skillCharacterClass];
           const skillTag = $("<li />");
           skillTag.addClass("item-passive-skill");
-          const skillText = (item.skill ? item.skill.description : item[skillCharacterClass].description).replace("&#039;", "'");
+          const skillText = (item.skill ? item.skill.description : item[skillCharacterClass].description);
           if (itemSkill.trigger_charge > 0) {
             skillTag.addClass("form-check charge-type-skill");
             const skillCheckbox = $("<input />").attr("type", "checkbox").attr("id", "item-skill-" + index).addClass("form-check-input item-skill-check").data("slot-index", index);
@@ -302,7 +302,7 @@ $(function () {
     if (item.skill || item["skill_" + $("select.character-class").val()]) {
       link.closest("div.d-table-row").find(".item-skill")
         .removeClass("d-none")
-        .attr("title", (item.skill ? item.skill.description : item["skill_" + $("select.character-class").val()].description).replace("&#039;", "'"));
+        .attr("title", (item.skill ? item.skill.description : item["skill_" + $("select.character-class").val()].description));
     } else {
       link.closest("div.d-table-row").find(".item-skill")
         .addClass("d-none")
