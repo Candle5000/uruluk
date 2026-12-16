@@ -302,7 +302,7 @@ $(function () {
     if (item.skill || item["skill_" + $("select.character-class").val()]) {
       link.closest("div.d-table-row").find(".item-skill")
         .removeClass("d-none")
-        .attr("title", (item.skill ? item.skill.description : item["skill_" + $("select.character-class").val()].description));
+        .attr("title", (item.skill ? item.skill.description : item["skill_" + $("select.character-class").val()].description).replace("&#039;", "'"));
     } else {
       link.closest("div.d-table-row").find(".item-skill")
         .addClass("d-none")
